@@ -1,0 +1,18 @@
+{
+  "sampling_rate_hz": 256,
+  "window_sec": 4.0,
+  "stride_sec": 2.0,
+  "bandpass_low_hz": 0.5,
+  "bandpass_high_hz": 45.0,
+  "notch_freq_hz": 60.0,
+  "max_abs_uv": 500.0,
+  "max_kurtosis": 15.0,
+  "k_values": [1, 3, 5, 10, "all"],
+  "selection_methods": ["mutual_info", "mrmr", "random_forest"],
+  "test_size": 0.2,
+  "val_size": 0.15,
+  "batch_size": 32,
+  "epochs": 15,
+  "learning_rate": 0.001,
+  "seed": 42
+}
